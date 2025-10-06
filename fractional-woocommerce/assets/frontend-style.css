@@ -1,0 +1,349 @@
+/* Fractional WooCommerce Frontend Styles */
+
+/* Quantity input enhancements */
+.woocommerce .quantity input[type="number"] {
+    text-align: center;
+    font-weight: 600;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+.woocommerce .quantity input[type="number"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+.woocommerce .quantity input[type="number"]:invalid {
+    border-color: #dc3545;
+    background-color: #f8d7da;
+}
+
+/* Fractional quantity indicators */
+.fw-fractional-indicator {
+    display: inline-block;
+    background: #007cba;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.fw-fractional-indicator::before {
+    content: "1/2";
+    font-family: monospace;
+}
+
+/* Quantity input with fractional support */
+.fw-quantity-input {
+    position: relative;
+    display: inline-block;
+}
+
+.fw-quantity-input input[type="number"] {
+    padding-right: 30px;
+}
+
+.fw-quantity-input .fw-decimal-indicator {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    font-size: 12px;
+    pointer-events: none;
+}
+
+/* Step quantity hints */
+.fw-step-hint {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.fw-step-hint::before {
+    content: "Step: ";
+    font-weight: 600;
+}
+
+/* Quantity validation messages */
+.fw-quantity-error {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 5px;
+    display: none;
+}
+
+.fw-quantity-error.show {
+    display: block;
+}
+
+.fw-quantity-success {
+    color: #28a745;
+    font-size: 12px;
+    margin-top: 5px;
+    display: none;
+}
+
+.fw-quantity-success.show {
+    display: block;
+}
+
+/* Cart quantity inputs */
+.woocommerce-cart .cart .quantity input[type="number"] {
+    width: 80px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-weight: 600;
+}
+
+.woocommerce-cart .cart .quantity input[type="number"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Checkout quantity inputs */
+.woocommerce-checkout .quantity input[type="number"] {
+    width: 80px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-weight: 600;
+}
+
+.woocommerce-checkout .quantity input[type="number"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Product page quantity input */
+.single-product .quantity input[type="number"] {
+    width: 100px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.single-product .quantity input[type="number"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Composite products quantity inputs */
+.woocommerce-composite-products .quantity input[type="number"] {
+    width: 100px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 10px;
+    font-weight: 600;
+}
+
+.woocommerce-composite-products .quantity input[type="number"]:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Quantity input with plus/minus buttons */
+.fw-quantity-with-buttons {
+    display: flex;
+    align-items: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.fw-quantity-with-buttons button {
+    background: #f8f9fa;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+.fw-quantity-with-buttons button:hover {
+    background: #e9ecef;
+    color: #23282d;
+}
+
+.fw-quantity-with-buttons button:active {
+    background: #dee2e6;
+}
+
+.fw-quantity-with-buttons input[type="number"] {
+    border: none;
+    text-align: center;
+    padding: 8px 12px;
+    font-weight: 600;
+    min-width: 60px;
+}
+
+.fw-quantity-with-buttons input[type="number"]:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* Fractional quantity display */
+.fw-fractional-display {
+    display: inline-block;
+    background: #e3f2fd;
+    color: #1976d2;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
+/* Quantity validation states */
+.fw-quantity-valid {
+    border-color: #28a745 !important;
+    background-color: #f8fff9;
+}
+
+.fw-quantity-invalid {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5;
+}
+
+.fw-quantity-warning {
+    border-color: #ffc107 !important;
+    background-color: #fffbf0;
+}
+
+/* Loading states */
+.fw-quantity-loading {
+    position: relative;
+    color: transparent;
+}
+
+.fw-quantity-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .woocommerce .quantity input[type="number"] {
+        width: 80px;
+        font-size: 14px;
+    }
+    
+    .single-product .quantity input[type="number"] {
+        width: 80px;
+        font-size: 14px;
+    }
+    
+    .fw-quantity-with-buttons {
+        width: 100%;
+        max-width: 120px;
+    }
+    
+    .fw-quantity-with-buttons input[type="number"] {
+        min-width: 50px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .woocommerce .quantity input[type="number"] {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .woocommerce .quantity input[type="number"]:focus {
+        border-color: #007cba;
+        background-color: #1e1e1e;
+    }
+    
+    .woocommerce .quantity input[type="number"]:invalid {
+        border-color: #dc3545;
+        background-color: #2c1e1e;
+    }
+    
+    .fw-fractional-indicator {
+        background: #007cba;
+        color: #fff;
+    }
+    
+    .fw-decimal-indicator {
+        color: #f0f0f1;
+    }
+    
+    .fw-step-hint {
+        color: #f0f0f1;
+    }
+    
+    .fw-quantity-with-buttons {
+        border-color: #3c434a;
+    }
+    
+    .fw-quantity-with-buttons button {
+        background: #2c2c2c;
+        color: #f0f0f1;
+    }
+    
+    .fw-quantity-with-buttons button:hover {
+        background: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .fw-quantity-with-buttons input[type="number"] {
+        background-color: #2c2c2c;
+        color: #f0f0f1;
+    }
+    
+    .fw-fractional-display {
+        background: #1a365d;
+        color: #90caf9;
+    }
+    
+    .fw-quantity-valid {
+        border-color: #28a745 !important;
+        background-color: #1e2e1e !important;
+    }
+    
+    .fw-quantity-invalid {
+        border-color: #dc3545 !important;
+        background-color: #2e1e1e !important;
+    }
+    
+    .fw-quantity-warning {
+        border-color: #ffc107 !important;
+        background-color: #2e2a1e !important;
+    }
+}
