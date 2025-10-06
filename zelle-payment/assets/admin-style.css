@@ -1,0 +1,257 @@
+/* Zelle Payment Admin Styles */
+
+.zp-admin-settings {
+    max-width: 800px;
+}
+
+.zp-admin-settings .form-table th {
+    width: 200px;
+    padding: 15px 10px 15px 0;
+    vertical-align: top;
+}
+
+.zp-admin-settings .form-table td {
+    padding: 15px 10px;
+}
+
+.zp-admin-settings input[type="text"],
+.zp-admin-settings input[type="email"],
+.zp-admin-settings textarea,
+.zp-admin-settings select {
+    width: 100%;
+    max-width: 400px;
+}
+
+.zp-admin-settings textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.zp-admin-settings .description {
+    color: #666;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.zp-admin-settings .woocommerce-help-tip {
+    margin-left: 5px;
+}
+
+/* Settings preview */
+.zp-settings-preview {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.zp-settings-preview h4 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+}
+
+.zp-settings-preview p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Payment method icon */
+.zp-payment-icon {
+    max-width: 32px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* Admin notices */
+.zp-admin-notice {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.zp-admin-notice-success {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.zp-admin-notice-error {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+.zp-admin-notice-warning {
+    background-color: #fff3cd;
+    border-color: #ffc107;
+    color: #856404;
+}
+
+.zp-admin-notice-info {
+    background-color: #d1ecf1;
+    border-color: #17a2b8;
+    color: #0c5460;
+}
+
+/* Settings sections */
+.zp-settings-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.zp-settings-section h3 {
+    margin: 0 0 15px 0;
+    color: #23282d;
+    font-size: 16px;
+}
+
+.zp-settings-section .form-table {
+    margin: 0;
+}
+
+/* Payment instructions preview */
+.zp-instructions-preview {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 15px 0;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.zp-instructions-preview h4 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+    font-size: 14px;
+}
+
+/* Test mode indicator */
+.zp-test-mode {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 15px 0;
+    color: #856404;
+    font-weight: 600;
+}
+
+.zp-test-mode::before {
+    content: "⚠️ ";
+    margin-right: 5px;
+}
+
+/* Payment method status */
+.zp-payment-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.zp-payment-status-enabled {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.zp-payment-status-disabled {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Settings validation */
+.zp-field-error {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.25) !important;
+}
+
+.zp-field-success {
+    border-color: #28a745 !important;
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.25) !important;
+}
+
+.zp-validation-message {
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.zp-validation-message.error {
+    color: #dc3545;
+}
+
+.zp-validation-message.success {
+    color: #28a745;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .zp-admin-settings .form-table th {
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    .zp-admin-settings .form-table td {
+        padding: 10px 0;
+    }
+    
+    .zp-admin-settings input[type="text"],
+    .zp-admin-settings input[type="email"],
+    .zp-admin-settings textarea,
+    .zp-admin-settings select {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .zp-settings-section {
+        background-color: #1e1e1e;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .zp-settings-section h3 {
+        color: #f0f0f1;
+    }
+    
+    .zp-settings-preview {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+    }
+    
+    .zp-settings-preview h4 {
+        color: #f0f0f1;
+    }
+    
+    .zp-settings-preview p {
+        color: #f0f0f1;
+    }
+    
+    .zp-instructions-preview {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .zp-instructions-preview h4 {
+        color: #f0f0f1;
+    }
+}

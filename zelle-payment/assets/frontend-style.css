@@ -1,0 +1,496 @@
+/* Zelle Payment Frontend Styles */
+
+.zelle-payment-instructions {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.zp-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f1;
+}
+
+.zp-header h2 {
+    color: #23282d;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+
+.zp-header p {
+    color: #666;
+    font-size: 16px;
+    margin: 0;
+}
+
+.zp-payment-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.zp-payment-info h3,
+.zp-instructions h3,
+.zp-verification h3,
+.zp-email-instructions h3,
+.zp-help h3 {
+    color: #23282d;
+    margin: 0 0 15px 0;
+    font-size: 20px;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 10px;
+}
+
+.zp-payment-details {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.zp-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.zp-detail-row:last-child {
+    border-bottom: none;
+}
+
+.zp-label {
+    font-weight: 600;
+    color: #23282d;
+    flex: 1;
+}
+
+.zp-value {
+    color: #666;
+    font-weight: 500;
+}
+
+.zp-amount {
+    color: #28a745;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.zp-email {
+    color: #007cba;
+    font-weight: 600;
+    font-family: monospace;
+    background: #e3f2fd;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.zp-steps {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.zp-steps li {
+    margin: 10px 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+.zp-steps strong {
+    color: #23282d;
+    font-weight: 600;
+}
+
+.zp-verification {
+    background: #e3f2fd;
+    border: 1px solid #bbdefb;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.zp-verification h3 {
+    color: #1976d2;
+    margin: 0 0 15px 0;
+}
+
+.zp-verification p {
+    color: #666;
+    margin: 0 0 15px 0;
+}
+
+.zp-verify-payment-btn {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.zp-verify-payment-btn:hover {
+    background: #218838;
+    transform: translateY(-1px);
+}
+
+.zp-verify-payment-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.zp-btn-loading {
+    display: none;
+}
+
+.zp-verify-payment-btn.loading .zp-btn-text {
+    display: none;
+}
+
+.zp-verify-payment-btn.loading .zp-btn-loading {
+    display: inline;
+}
+
+.zp-verification-status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.zp-verification-status.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.zp-verification-status.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.zp-email-instructions {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.zp-email-instructions h3 {
+    color: #856404;
+    margin: 0 0 15px 0;
+}
+
+.zp-email-instructions p {
+    color: #666;
+    margin: 0 0 15px 0;
+}
+
+.zp-send-instructions-btn {
+    background: #ffc107;
+    color: #212529;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.zp-send-instructions-btn:hover {
+    background: #e0a800;
+    transform: translateY(-1px);
+}
+
+.zp-send-instructions-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.zp-send-instructions-btn.loading .zp-btn-text {
+    display: none;
+}
+
+.zp-send-instructions-btn.loading .zp-btn-loading {
+    display: inline;
+}
+
+.zp-email-status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.zp-email-status.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.zp-email-status.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.zp-help {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.zp-help h3 {
+    color: #23282d;
+    margin: 0 0 15px 0;
+}
+
+.zp-help p {
+    color: #666;
+    margin: 0 0 15px 0;
+}
+
+.zp-help ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.zp-help li {
+    color: #666;
+    margin: 5px 0;
+}
+
+.zp-help li a {
+    color: #007cba;
+    text-decoration: none;
+}
+
+.zp-help li a:hover {
+    text-decoration: underline;
+}
+
+/* Payment method selection */
+.woocommerce-checkout .payment_method_zelle_payment {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 10px 0;
+}
+
+.woocommerce-checkout .payment_method_zelle_payment .payment_box {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.woocommerce-checkout .payment_method_zelle_payment .payment_box p {
+    margin: 0 0 10px 0;
+    color: #666;
+}
+
+.woocommerce-checkout .payment_method_zelle_payment .payment_box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .zelle-payment-instructions {
+        padding: 15px;
+    }
+    
+    .zp-header h2 {
+        font-size: 24px;
+    }
+    
+    .zp-payment-card {
+        padding: 20px;
+    }
+    
+    .zp-detail-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .zp-detail-row .zp-label {
+        margin-bottom: 5px;
+    }
+    
+    .zp-verify-payment-btn,
+    .zp-send-instructions-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .zp-steps {
+        padding-left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .zelle-payment-instructions {
+        padding: 10px;
+    }
+    
+    .zp-payment-card {
+        padding: 15px;
+    }
+    
+    .zp-header h2 {
+        font-size: 20px;
+    }
+    
+    .zp-payment-info h3,
+    .zp-instructions h3,
+    .zp-verification h3,
+    .zp-email-instructions h3,
+    .zp-help h3 {
+        font-size: 18px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .zelle-payment-instructions {
+        background-color: #1e1e1e;
+        color: #f0f0f1;
+    }
+    
+    .zp-header h2 {
+        color: #f0f0f1;
+    }
+    
+    .zp-header p {
+        color: #f0f0f1;
+    }
+    
+    .zp-payment-card {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+    }
+    
+    .zp-payment-info h3,
+    .zp-instructions h3,
+    .zp-verification h3,
+    .zp-email-instructions h3,
+    .zp-help h3 {
+        color: #f0f0f1;
+        border-color: #3c434a;
+    }
+    
+    .zp-payment-details {
+        background-color: #1e1e1e;
+        border-color: #3c434a;
+    }
+    
+    .zp-label {
+        color: #f0f0f1;
+    }
+    
+    .zp-value {
+        color: #f0f0f1;
+    }
+    
+    .zp-steps li {
+        color: #f0f0f1;
+    }
+    
+    .zp-steps strong {
+        color: #f0f0f1;
+    }
+    
+    .zp-verification {
+        background-color: #1a365d;
+        border-color: #2c5282;
+    }
+    
+    .zp-verification h3 {
+        color: #90caf9;
+    }
+    
+    .zp-email-instructions {
+        background-color: #2e2a1e;
+        border-color: #4a3c1e;
+    }
+    
+    .zp-email-instructions h3 {
+        color: #ffc107;
+    }
+    
+    .zp-help {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+    }
+    
+    .zp-help h3 {
+        color: #f0f0f1;
+    }
+    
+    .zp-help li {
+        color: #f0f0f1;
+    }
+}
+
+/* Accessibility improvements */
+.zp-verify-payment-btn:focus,
+.zp-send-instructions-btn:focus {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+.zp-verify-payment-btn:focus-visible,
+.zp-send-instructions-btn:focus-visible {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .zp-payment-details {
+        border-width: 2px;
+    }
+    
+    .zp-verify-payment-btn,
+    .zp-send-instructions-btn {
+        border: 2px solid currentColor;
+    }
+    
+    .zp-detail-row {
+        border-bottom-width: 2px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .zp-verify-payment-btn:hover,
+    .zp-send-instructions-btn:hover {
+        transform: none;
+    }
+}
