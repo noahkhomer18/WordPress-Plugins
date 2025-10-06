@@ -1,0 +1,547 @@
+/* CSS Animations Frontend Styles */
+
+/* Keyframe animations */
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slide {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% { transform: translate3d(0,0,0); }
+    40%, 43% { transform: translate3d(0,-30px,0); }
+    70% { transform: translate3d(0,-15px,0); }
+    90% { transform: translate3d(0,-4px,0); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+    20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+
+@keyframes zoom {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes flip {
+    from { transform: perspective(400px) rotateY(0); }
+    to { transform: perspective(400px) rotateY(180deg); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideInDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideInLeft {
+    from { transform: translateX(-30px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(30px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Base animation classes */
+.ca-hover-effect {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.ca-hover-effect:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.ca-scroll-animation {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.ca-scroll-animation.ca-animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ca-button-animation {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    background: #007cba;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ca-button-animation:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    background: #005a87;
+}
+
+.ca-button-animation:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.ca-form-animation {
+    transition: all 0.3s ease;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.ca-form-animation:focus {
+    outline: none;
+    transform: scale(1.02);
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.25);
+    border-color: #007cba;
+}
+
+.ca-image-animation {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.ca-image-animation:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.ca-text-animation {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.ca-text-animation:hover {
+    transform: scale(1.1);
+    color: #007cba;
+}
+
+.ca-page-transition {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Animation utilities */
+.ca-fade-in {
+    animation: fade 0.5s ease;
+}
+
+.ca-slide-in {
+    animation: slide 0.5s ease;
+}
+
+.ca-bounce-in {
+    animation: bounce 0.6s ease;
+}
+
+.ca-pulse-in {
+    animation: pulse 0.6s ease;
+}
+
+.ca-shake-in {
+    animation: shake 0.6s ease;
+}
+
+.ca-zoom-in {
+    animation: zoom 0.5s ease;
+}
+
+.ca-rotate-in {
+    animation: rotate 0.6s ease;
+}
+
+.ca-flip-in {
+    animation: flip 0.6s ease;
+}
+
+/* Staggered animations */
+.ca-stagger-1 { animation-delay: 0.1s; }
+.ca-stagger-2 { animation-delay: 0.2s; }
+.ca-stagger-3 { animation-delay: 0.3s; }
+.ca-stagger-4 { animation-delay: 0.4s; }
+.ca-stagger-5 { animation-delay: 0.5s; }
+
+/* Hover effects */
+.ca-hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.ca-hover-glow:hover {
+    box-shadow: 0 0 20px rgba(0,123,255,0.5);
+}
+
+.ca-hover-scale:hover {
+    transform: scale(1.1);
+}
+
+.ca-hover-rotate:hover {
+    transform: rotate(5deg);
+}
+
+.ca-hover-skew:hover {
+    transform: skewX(-5deg);
+}
+
+/* Loading animations */
+.ca-loading {
+    animation: pulse 1s infinite;
+}
+
+.ca-spinner {
+    animation: rotate 1s linear infinite;
+}
+
+.ca-bounce-loading {
+    animation: bounce 1s infinite;
+}
+
+/* Scroll-triggered animations */
+.ca-scroll-fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.ca-scroll-fade.ca-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ca-scroll-slide-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.6s ease;
+}
+
+.ca-scroll-slide-left.ca-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.ca-scroll-slide-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.6s ease;
+}
+
+.ca-scroll-slide-right.ca-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.ca-scroll-zoom {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.6s ease;
+}
+
+.ca-scroll-zoom.ca-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Text animations */
+.ca-text-reveal {
+    overflow: hidden;
+    position: relative;
+}
+
+.ca-text-reveal::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #007cba;
+    transform: translateX(-100%);
+    animation: slide 0.6s ease forwards;
+}
+
+.ca-text-typing {
+    overflow: hidden;
+    border-right: 2px solid #007cba;
+    white-space: nowrap;
+    animation: typing 2s steps(40) forwards;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+/* Image animations */
+.ca-image-parallax {
+    transform: translateZ(0);
+    transition: transform 0.3s ease;
+}
+
+.ca-image-zoom-on-hover {
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.ca-image-zoom-on-hover img {
+    transition: transform 0.3s ease;
+}
+
+.ca-image-zoom-on-hover:hover img {
+    transform: scale(1.1);
+}
+
+/* Button animations */
+.ca-button-ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ca-button-ripple::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.ca-button-ripple:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Form animations */
+.ca-form-floating-label {
+    position: relative;
+}
+
+.ca-form-floating-label input {
+    transition: all 0.3s ease;
+}
+
+.ca-form-floating-label label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+    pointer-events: none;
+    color: #666;
+}
+
+.ca-form-floating-label input:focus + label,
+.ca-form-floating-label input:not(:placeholder-shown) + label {
+    top: 0;
+    left: 8px;
+    font-size: 12px;
+    color: #007cba;
+    background: white;
+    padding: 0 4px;
+}
+
+/* Card animations */
+.ca-card {
+    transition: all 0.3s ease;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+}
+
+.ca-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.ca-card-flip {
+    perspective: 1000px;
+    width: 200px;
+    height: 200px;
+}
+
+.ca-card-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.ca-card-flip:hover .ca-card-flip-inner {
+    transform: rotateY(180deg);
+}
+
+.ca-card-flip-front,
+.ca-card-flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ca-card-flip-back {
+    transform: rotateY(180deg);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .ca-hover-effect:hover {
+        transform: none;
+    }
+    
+    .ca-button-animation:hover {
+        transform: none;
+    }
+    
+    .ca-image-animation:hover {
+        transform: none;
+    }
+    
+    .ca-text-animation:hover {
+        transform: none;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .ca-hover-effect,
+    .ca-scroll-animation,
+    .ca-button-animation,
+    .ca-form-animation,
+    .ca-image-animation,
+    .ca-text-animation,
+    .ca-page-transition,
+    .ca-fade-in,
+    .ca-slide-in,
+    .ca-bounce-in,
+    .ca-pulse-in,
+    .ca-shake-in,
+    .ca-zoom-in,
+    .ca-rotate-in,
+    .ca-flip-in,
+    .ca-hover-lift,
+    .ca-hover-glow,
+    .ca-hover-scale,
+    .ca-hover-rotate,
+    .ca-hover-skew,
+    .ca-loading,
+    .ca-spinner,
+    .ca-bounce-loading,
+    .ca-scroll-fade,
+    .ca-scroll-slide-left,
+    .ca-scroll-slide-right,
+    .ca-scroll-zoom,
+    .ca-text-reveal,
+    .ca-text-typing,
+    .ca-image-parallax,
+    .ca-image-zoom-on-hover,
+    .ca-button-ripple,
+    .ca-form-floating-label,
+    .ca-card,
+    .ca-card-flip {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .ca-hover-effect:hover {
+        border: 2px solid currentColor;
+    }
+    
+    .ca-button-animation {
+        border: 2px solid currentColor;
+    }
+    
+    .ca-form-animation {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .ca-card {
+        background-color: #1e1e1e;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .ca-form-animation {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .ca-form-animation:focus {
+        border-color: #007cba;
+    }
+    
+    .ca-form-floating-label label {
+        color: #f0f0f1;
+    }
+    
+    .ca-form-floating-label input:focus + label,
+    .ca-form-floating-label input:not(:placeholder-shown) + label {
+        background: #1e1e1e;
+        color: #007cba;
+    }
+}
+
+/* Print styles */
+@media print {
+    .ca-hover-effect,
+    .ca-scroll-animation,
+    .ca-button-animation,
+    .ca-form-animation,
+    .ca-image-animation,
+    .ca-text-animation,
+    .ca-page-transition {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}
