@@ -1,0 +1,358 @@
+/* Media Sync Admin Styles */
+
+.ms-dashboard {
+    max-width: 1200px;
+}
+
+.ms-settings {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ms-settings h2 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.ms-connection-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.ms-status {
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.ms-status.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.ms-status.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.ms-status.testing {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.ms-sync-controls {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ms-sync-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ms-sync-options label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.ms-sync-options label:hover {
+    background-color: #f8f9fa;
+    border-color: #007cba;
+}
+
+.ms-sync-options input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.ms-sync-actions {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.ms-progress {
+    margin: 20px 0;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.ms-progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.ms-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #007cba, #00a0d2);
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+.ms-progress-text {
+    text-align: center;
+    margin: 0 0 10px 0;
+    color: #666;
+    font-weight: 500;
+}
+
+.ms-progress-details {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.ms-sync-log {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ms-log-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.ms-log-content {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.ms-log-content table {
+    margin: 0;
+    border: none;
+}
+
+.ms-log-content th,
+.ms-log-content td {
+    padding: 10px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.ms-log-content th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.ms-log-content tr:hover {
+    background-color: #f8f9fa;
+}
+
+.ms-success {
+    color: #155724;
+    font-weight: 600;
+}
+
+.ms-error {
+    color: #721c24;
+    font-weight: 600;
+}
+
+.ms-notice {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.ms-notice-success {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.ms-notice-error {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+.ms-notice-warning {
+    background-color: #fff3cd;
+    border-color: #ffc107;
+    color: #856404;
+}
+
+.ms-notice-info {
+    background-color: #d1ecf1;
+    border-color: #17a2b8;
+    color: #0c5460;
+}
+
+.ms-loading {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.ms-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.ms-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ms-stat-card h3 {
+    font-size: 1.5em;
+    margin: 0 0 5px 0;
+    color: #23282d;
+}
+
+.ms-stat-card p {
+    margin: 0;
+    color: #666;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ms-sync-summary {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.ms-sync-summary h3 {
+    margin: 0 0 10px 0;
+    color: #23282d;
+}
+
+.ms-sync-summary ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.ms-sync-summary li {
+    margin: 5px 0;
+    color: #666;
+}
+
+/* Form styling */
+.ms-settings .form-table th {
+    width: 150px;
+    padding: 15px 10px 15px 0;
+    vertical-align: top;
+}
+
+.ms-settings .form-table td {
+    padding: 15px 10px;
+}
+
+.ms-settings input[type="url"],
+.ms-settings input[type="text"],
+.ms-settings select {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .ms-sync-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .ms-sync-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .ms-connection-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .ms-log-controls {
+        flex-direction: column;
+    }
+    
+    .ms-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .ms-settings,
+    .ms-sync-controls,
+    .ms-sync-log {
+        background-color: #1e1e1e;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .ms-settings h2,
+    .ms-sync-controls h2,
+    .ms-sync-log h2 {
+        color: #f0f0f1;
+    }
+    
+    .ms-log-content {
+        background-color: #2c2c2c;
+        border-color: #3c434a;
+    }
+    
+    .ms-log-content th {
+        background-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .ms-log-content tr:hover {
+        background-color: #3c434a;
+    }
+}
