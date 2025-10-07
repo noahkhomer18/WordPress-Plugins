@@ -192,3 +192,10 @@ This project aims to address real user pain points identified from Reddit discus
 - User-friendly interfaces
 - Proper error handling
 - Regular Git commits for transparency
+
+Guidelines:
+- Use small, focused commits with clear messages
+- Match existing structure for new plugins (main file, assets, README)
+- Ensure security: sanitize input, escape output, verify nonces
+- Test in a vanilla WP install and with common themes/plugins
+- Add or update README sections for any notable changes
