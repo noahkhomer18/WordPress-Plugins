@@ -14,11 +14,38 @@ A curated collection of 11 WordPress plugins inspired by real "wish-there-was" r
 ### 1. Site Change Log Plugin
 **Reddit Request:** "I wish there was a plugin that let one keep a record of site changes, etc. Like a record of why a plugin was installed, what it's used for..."
 
+What it does:
+- Tracks site-level changes, plugin/theme install/activate/deactivate events
+- Lets admins record "why" a plugin was added and what it's used for
+- Provides an admin log with filtering, export, and notes
+
+Why it matters:
+- Creates institutional memory for agencies/teams
+- Reduces time spent rediscovering context during maintenance
+
 ### 2. Media Cleanup Plugin
 **Reddit Request:** "I would like a plugin that helps me identify and delete unused images in the media library in Elementor."
 
+What it does:
+- Scans posts, pages, custom fields, and common builders for media references
+- Flags orphaned or unused images with a safe review queue
+- Offers bulk actions with a two-step trash process for safety
+
+Why it matters:
+- Reclaims storage and speeds up backups and deploys
+- Safer than manual deletion; minimizes content breakage
+
 ### 3. Media Sync Plugin
 **Reddit Request:** "Something to synchronize media between sites (ie staging → prod). Not just copy the uploads folder but synchronize media ID references."
+
+What it does:
+- Maps media between environments and rewrites IDs/URLs in content
+- Handles attachment metadata and common builder references
+- Dry-run mode shows what would change before applying
+
+Why it matters:
+- Prevents broken images after staging → production deploys
+- Saves hours of manual relinking and QA
 
 ### 4. Simple Cache Plugin
 **Reddit Request:** "A simple page cache plugin that does 1-2 things well would be awesome."
