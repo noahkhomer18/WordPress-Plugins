@@ -199,3 +199,12 @@ Guidelines:
 - Ensure security: sanitize input, escape output, verify nonces
 - Test in a vanilla WP install and with common themes/plugins
 - Add or update README sections for any notable changes
+
+## Roadmap
+
+- Add unit/integration tests for critical paths
+- Add GitHub Actions for linting and basic CI builds
+- Provide sample import/export data where relevant (e.g., filters)
+- Add REST endpoints for selected plugins (e.g., detector reports)
+- Create a demo site with all plugins pre-installed
+- Add i18n `.pot` files and more translations
