@@ -110,11 +110,38 @@ Why it matters:
 ### 9. CSS Animations Plugin
 **Reddit Request:** "... allow me to instantly apply site-wide CSS animation … and it'll apply to every page and every post."
 
+What it does:
+- Global toggles for hover/scroll/form/image/text animations
+- Duration, delay, timing, reduced-motion, and mobile controls
+- Admin preview and custom CSS injection
+
+Why it matters:
+- Adds tasteful motion without code edits on every page
+- Respects accessibility and performance preferences
+
 ### 10. Plugin Usage Detector
 **Reddit Request:** "The plugin that's detects what plugin is not in use. Not like active or anything. Like if you ever build any section with it, so you don't mess up your site by deleting it."
 
+What it does:
+- Scans DB, options, transients, widgets, menus, files, and themes for references
+- Flags potential usage locations with risk levels and recommendations
+- Exportable report for cleanup planning
+
+Why it matters:
+- Helps safely identify truly unused plugins
+- Reduces plugin sprawl and maintenance risk
+
 ### 11. Client Control Plugin
 **Reddit Request:** "The one that makes clients pay on time and not change scope halfway through the project." (Tongue-in-cheek)
+
+What it does:
+- Client/project tracker with payment reminders and scope change logging
+- Invoice generation, deadline alerts, and communication log
+- Optional client-facing portal with status snapshots
+
+Why it matters:
+- Addresses real agency pain around scope creep and late payments
+- Encourages process discipline with clear records
 
 ## Development Structure
 
