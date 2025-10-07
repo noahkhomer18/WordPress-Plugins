@@ -152,6 +152,23 @@ Each plugin follows WordPress standards:
 - Proper documentation
 - Git commits for each feature
 
+Repository layout:
+```
+WordPress-Plugins/
+├── site-change-log/
+├── media-cleanup/
+├── media-sync/
+├── simple-cache/
+├── fractional-woocommerce/
+├── debug-tracker/
+├── frontend-filters/
+├── zelle-payment/
+├── css-animations/
+├── plugin-detector/
+├── client-control/
+└── README.md
+```
+
 ## Installation
 
 Each plugin can be installed individually by copying the plugin folder to `/wp-content/plugins/` and activating through the WordPress admin.
