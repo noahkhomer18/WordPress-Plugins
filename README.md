@@ -86,8 +86,26 @@ Why it matters:
 ### 7. Frontend Filters Plugin
 **Reddit Request:** "I would really like a feature that creates content filtering of posts in a query block … Preferably without having to refresh the page."
 
+What it does:
+- AJAX-powered filtering of posts by taxonomy, date, search, sort
+- Shortcode and block-friendly integration, accessible controls
+- Optional pagination and animation for smooth UX
+
+Why it matters:
+- Faster exploration of content without full page reloads
+- Minimal footprint compared to bloated filtering suites
+
 ### 8. Zelle Payment Plugin
 **Reddit Request:** "A Zelle payment processor for WordPress would be a huge hit."
+
+What it does:
+- Adds a WooCommerce gateway for paying via Zelle
+- Clear payment instructions and optional verification flow
+- Admin settings for email/name, order notes, and instructions
+
+Why it matters:
+- Offers a simple payment alternative where Zelle is preferred
+- Reduces overhead vs. heavy gateways when simplicity is the goal
 
 ### 9. CSS Animations Plugin
 **Reddit Request:** "... allow me to instantly apply site-wide CSS animation … and it'll apply to every page and every post."
