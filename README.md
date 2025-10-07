@@ -200,6 +200,16 @@ Guidelines:
 - Test in a vanilla WP install and with common themes/plugins
 - Add or update README sections for any notable changes
 
+## Changelog & Credits
+
+### v1.0.0
+- Initial release of 11 plugins based on Reddit requests
+- Documentation added for each plugin with what/why
+- Installation, structure, contributing, and roadmap sections
+
+Credits:
+- Community ideas sourced from Reddit "wish-there-was" threads
+- Built by Noah and collaborators interested in pragmatic WP tooling
 ## Roadmap
 
 - Add unit/integration tests for critical paths
