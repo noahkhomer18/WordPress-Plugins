@@ -156,6 +156,17 @@ Each plugin follows WordPress standards:
 
 Each plugin can be installed individually by copying the plugin folder to `/wp-content/plugins/` and activating through the WordPress admin.
 
+Quick steps:
+1. Download this repo or the specific plugin folder
+2. Place the chosen plugin directory into `wp-content/plugins/`
+3. In WP Admin → Plugins, activate the plugin
+4. Visit the plugin's Settings page (if applicable) to configure
+
+Notes:
+- WooCommerce is required for the Zelle Payment plugin
+- Some features (e.g., AJAX filtering) may require permalinks enabled
+- For best performance, avoid overlapping functionality with other plugins
+
 ## Contributing
 
 This project aims to address real user pain points identified from Reddit discussions. Each plugin is developed with:
