@@ -1,6 +1,13 @@
 # WordPress "Wish-There-Was" Plugins Collection
 
-A collection of WordPress plugins based on real user requests from Reddit. Each plugin addresses a specific pain point that users have expressed wanting solutions for.
+A curated collection of 11 WordPress plugins inspired by real "wish-there-was" requests from Reddit. The goal is to build small, focused, well-documented plugins that solve specific pains without bloat, each committed in atomic steps for transparency and a healthy contribution history.
+
+## Overview & Goals
+
+- Build practical, lightweight plugins that do a few things well
+- Keep structure consistent: main PHP file, assets, admin UI, README
+- Ship accessible, performant, and secure defaults (nonces, sanitization, escaping)
+- Maintain high commit granularity for clear history and easy review
 
 ## Plugin List
 
