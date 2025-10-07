@@ -50,11 +50,38 @@ Why it matters:
 ### 4. Simple Cache Plugin
 **Reddit Request:** "A simple page cache plugin that does 1-2 things well would be awesome."
 
+What it does:
+- Generates static HTML for public pages with smart invalidation
+- Simple on/off controls and per-page bypass
+- Works well with most themes and minimal configuration
+
+Why it matters:
+- Faster TTFB and improved Core Web Vitals without bloat
+- Fewer moving parts than heavy cache stacks
+
 ### 5. Fractional WooCommerce Plugin
 **Reddit Request:** "Like woo composite products but be able to totally control order quantity, i.e. let someone order 1.5 of an item within composite products!"
 
+What it does:
+- Enables decimal quantities in WooCommerce product types
+- Validates step sizes (e.g., 0.25, 0.5) and stock math
+- Frontend UI adapted for fractional quantity inputs
+
+Why it matters:
+- Supports shops that sell by weight/volume/length
+- Reduces friction for composite and bundle use-cases
+
 ### 6. Debug Tracker Plugin
 **Reddit Request:** "The one that tells me what the user actually did to cause whatever problem they want me to fix vs having to Dr. House my way through troubleshooting."
+
+What it does:
+- Logs key user actions and environment info (consent-aware)
+- Captures recent events to help reproduce issues
+- Admin viewer with filtering and export
+
+Why it matters:
+- Speeds up troubleshooting; fewer guesswork cycles
+- Better context for support teams and audits
 
 ### 7. Frontend Filters Plugin
 **Reddit Request:** "I would really like a feature that creates content filtering of posts in a query block … Preferably without having to refresh the page."
