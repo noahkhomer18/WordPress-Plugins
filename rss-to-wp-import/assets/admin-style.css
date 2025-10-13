@@ -1,0 +1,578 @@
+/* RSS to WP Import Admin Styles */
+
+.rssi-dashboard {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.rssi-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.rssi-stat-box {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 20px;
+    text-align: center;
+}
+
+.rssi-stat-box h3 {
+    margin: 0 0 10px 0;
+    color: #495057;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rssi-stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #007cba;
+    display: block;
+}
+
+.rssi-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.rssi-actions button {
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+.rssi-feeds-list {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.rssi-feeds-list h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.rssi-feed-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: box-shadow 0.2s ease;
+}
+
+.rssi-feed-item:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.feed-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.feed-header h3 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.feed-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.feed-status.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.feed-status.inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.feed-status.importing {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.feed-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.feed-details p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.feed-details strong {
+    color: #333;
+    font-weight: 600;
+}
+
+.feed-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.feed-actions button {
+    font-size: 12px;
+    padding: 6px 12px;
+}
+
+.rssi-settings {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.rssi-settings h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.rssi-log-container {
+    max-height: 600px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.rssi-log-entry {
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+}
+
+.rssi-log-entry:last-child {
+    border-bottom: none;
+}
+
+.log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.log-time {
+    color: #666;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+.log-status {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.log-status.log-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.log-status.log-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.log-status.log-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.log-message {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.log-details {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 3px;
+    padding: 8px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #666;
+    white-space: pre-wrap;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Feed Form Modal */
+.rssi-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.rssi-modal-content {
+    background: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 90%;
+    max-height: 90%;
+    overflow-y: auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.rssi-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.rssi-modal-title {
+    margin: 0;
+    color: #333;
+}
+
+.rssi-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rssi-modal-close:hover {
+    color: #333;
+}
+
+.rssi-feed-form {
+    display: grid;
+    gap: 20px;
+}
+
+.rssi-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.rssi-form-group label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.rssi-form-group input,
+.rssi-form-group select,
+.rssi-form-group textarea {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.rssi-form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.rssi-form-group .description {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.rssi-modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+/* Test Results */
+.rssi-test-results {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.rssi-test-results.success {
+    background: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.rssi-test-results.error {
+    background: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.rssi-test-results h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.rssi-test-results p {
+    margin: 0 0 5px 0;
+    font-size: 13px;
+}
+
+.rssi-test-results strong {
+    font-weight: 600;
+}
+
+/* Import Progress */
+.rssi-import-progress {
+    display: none;
+    margin: 20px 0;
+}
+
+.rssi-progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.rssi-progress-fill {
+    height: 100%;
+    background: #007cba;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.rssi-progress-text {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Feed Status Indicators */
+.rssi-status-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.rssi-status-indicator.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.rssi-status-indicator.inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.rssi-status-indicator.importing {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.rssi-status-indicator.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Loading states */
+.rssi-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.rssi-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .rssi-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .rssi-actions {
+        flex-direction: column;
+    }
+    
+    .rssi-actions button {
+        width: 100%;
+    }
+    
+    .feed-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .feed-actions {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    
+    .feed-actions button {
+        width: 100%;
+    }
+    
+    .feed-details {
+        grid-template-columns: 1fr;
+    }
+    
+    .rssi-modal-content {
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    .rssi-modal-actions {
+        flex-direction: column;
+    }
+    
+    .rssi-modal-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .rssi-dashboard,
+    .rssi-feeds-list,
+    .rssi-settings {
+        padding: 15px;
+    }
+    
+    .rssi-feed-item {
+        padding: 15px;
+    }
+    
+    .rssi-modal-content {
+        padding: 15px;
+        margin: 10px;
+    }
+}
+
+/* Feed Categories */
+.rssi-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.rssi-category {
+    background: #e9ecef;
+    color: #495057;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.rssi-category:hover {
+    background: #dee2e6;
+    color: #333;
+}
+
+/* Import Statistics */
+.rssi-import-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.rssi-stat {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+}
+
+.rssi-stat-number {
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.rssi-stat-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rssi-stat.success .rssi-stat-number {
+    color: #28a745;
+}
+
+.rssi-stat.error .rssi-stat-number {
+    color: #dc3545;
+}
+
+.rssi-stat.warning .rssi-stat-number {
+    color: #ffc107;
+}
