@@ -1,0 +1,172 @@
+/* Decision Tree FAQ Admin Styles */
+
+#dtf-builder {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.dtf-toolbar {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.dtf-toolbar button {
+    margin-right: 10px;
+}
+
+#dtf-canvas {
+    min-height: 400px;
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    position: relative;
+}
+
+.dtf-start-node {
+    text-align: center;
+    color: #666;
+    padding: 40px 20px;
+}
+
+.dtf-start-node h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.dtf-node {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    min-width: 200px;
+    position: relative;
+}
+
+.dtf-node.question {
+    background: #e7f3ff;
+    border-color: #0073aa;
+}
+
+.dtf-node.answer {
+    background: #f0f8e7;
+    border-color: #46b450;
+}
+
+.dtf-node h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.dtf-node input,
+.dtf-node textarea {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.dtf-node-actions {
+    margin-top: 10px;
+}
+
+.dtf-node-actions button {
+    font-size: 12px;
+    padding: 4px 8px;
+    margin-right: 5px;
+}
+
+.dtf-connection {
+    position: absolute;
+    height: 2px;
+    background: #0073aa;
+    z-index: 1;
+}
+
+.dtf-connection::after {
+    content: '';
+    position: absolute;
+    right: -5px;
+    top: -3px;
+    width: 0;
+    height: 0;
+    border-left: 5px solid #0073aa;
+    border-top: 3px solid transparent;
+    border-bottom: 3px solid transparent;
+}
+
+.dtf-tree-list {
+    margin-top: 20px;
+}
+
+.dtf-tree-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dtf-tree-item h4 {
+    margin: 0;
+}
+
+.dtf-tree-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.dtf-tree-actions button {
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+/* Drag and drop styles */
+.dtf-node.dragging {
+    opacity: 0.5;
+    transform: rotate(5deg);
+}
+
+.dtf-drop-zone {
+    border: 2px dashed #0073aa;
+    background: rgba(0, 115, 170, 0.1);
+    border-radius: 4px;
+    min-height: 50px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0073aa;
+    font-weight: bold;
+}
+
+.dtf-drop-zone.drag-over {
+    background: rgba(0, 115, 170, 0.2);
+    border-color: #005a87;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .dtf-node {
+        min-width: 150px;
+        margin: 5px;
+    }
+    
+    .dtf-toolbar {
+        text-align: center;
+    }
+    
+    .dtf-toolbar button {
+        margin: 5px;
+        display: inline-block;
+    }
+}
