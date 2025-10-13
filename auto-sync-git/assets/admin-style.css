@@ -1,0 +1,362 @@
+/* Auto Sync Git Admin Styles */
+
+.asg-settings {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.plugin-repo-row {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.plugin-repo-row .form-table {
+    margin-bottom: 10px;
+}
+
+.plugin-repo-row th {
+    width: 120px;
+    font-weight: 600;
+}
+
+.plugin-repo-row input[type="text"] {
+    width: 100%;
+    max-width: 300px;
+}
+
+.remove-plugin-repo {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.remove-plugin-repo:hover {
+    background: #c82333;
+}
+
+.asg-actions {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.asg-actions h2 {
+    margin-top: 0;
+    color: #495057;
+}
+
+.asg-actions button {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.asg-log-container {
+    max-height: 600px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.asg-log-entry {
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+}
+
+.asg-log-entry:last-child {
+    border-bottom: none;
+}
+
+.log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.log-time {
+    color: #666;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+.log-status {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.log-status.log-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.log-status.log-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.log-status.log-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.log-message {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.log-details {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 3px;
+    padding: 8px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #666;
+    white-space: pre-wrap;
+}
+
+.asg-connection-test {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 4px;
+    display: none;
+}
+
+.asg-connection-test.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.asg-connection-test.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.asg-sync-progress {
+    display: none;
+    margin: 20px 0;
+}
+
+.asg-progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.asg-progress-fill {
+    height: 100%;
+    background: #007cba;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.asg-progress-text {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.asg-repo-status {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.asg-repo-status.synced {
+    background: #28a745;
+}
+
+.asg-repo-status.pending {
+    background: #ffc107;
+}
+
+.asg-repo-status.error {
+    background: #dc3545;
+}
+
+.asg-repo-status.unknown {
+    background: #6c757d;
+}
+
+.asg-repo-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background: #fff;
+}
+
+.asg-repo-info {
+    flex: 1;
+}
+
+.asg-repo-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.asg-repo-url {
+    color: #666;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+.asg-repo-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.asg-repo-actions button {
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .plugin-repo-row {
+        padding: 10px;
+    }
+    
+    .plugin-repo-row .form-table th {
+        width: 100px;
+    }
+    
+    .plugin-repo-row input[type="text"] {
+        max-width: 100%;
+    }
+    
+    .remove-plugin-repo {
+        position: static;
+        margin-top: 10px;
+        display: block;
+    }
+    
+    .log-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .log-status {
+        margin-top: 5px;
+    }
+    
+    .asg-repo-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .asg-repo-actions {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* Loading states */
+.asg-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.asg-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Tooltips */
+.asg-tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.asg-tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 1000;
+}
+
+.asg-tooltip:hover::after {
+    opacity: 1;
+}
+
+/* Status indicators */
+.asg-status-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.asg-status-indicator.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.asg-status-indicator.inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.asg-status-indicator.pending {
+    background: #fff3cd;
+    color: #856404;
+}
