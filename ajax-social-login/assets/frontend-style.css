@@ -1,0 +1,358 @@
+/* AJAX Social Login Frontend Styles */
+
+.asl-social-login,
+.asl-social-register {
+    margin: 20px 0;
+}
+
+.asl-providers {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.asl-provider-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.asl-provider-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.asl-provider-btn:active {
+    transform: translateY(0);
+}
+
+.asl-provider-btn.asl-google {
+    border-color: #4285f4;
+    color: #4285f4;
+}
+
+.asl-provider-btn.asl-google:hover {
+    background: #4285f4;
+    color: white;
+}
+
+.asl-provider-btn.asl-facebook {
+    border-color: #1877f2;
+    color: #1877f2;
+}
+
+.asl-provider-btn.asl-facebook:hover {
+    background: #1877f2;
+    color: white;
+}
+
+.asl-provider-btn.asl-twitter {
+    border-color: #1da1f2;
+    color: #1da1f2;
+}
+
+.asl-provider-btn.asl-twitter:hover {
+    background: #1da1f2;
+    color: white;
+}
+
+.asl-provider-btn.asl-linkedin {
+    border-color: #0077b5;
+    color: #0077b5;
+}
+
+.asl-provider-btn.asl-linkedin:hover {
+    background: #0077b5;
+    color: white;
+}
+
+.asl-provider-icon {
+    width: 20px;
+    height: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.asl-provider-btn.asl-google .asl-provider-icon {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDQuMTY2NjdDMTEuODMzMyA0LjE2NjY3IDEzLjMzMzMgNS42NjY2NyAxMy4zMzMzIDcuNVYxMC4wODMzSDE1LjgzMzNDMTUuODMzMyA4LjI1IDE0LjMzMzMgNi43NSAxMi41IDYuNzVDMTAuNjY2NyA2Ljc1IDkuMTY2NjcgOC4yNSA5LjE2NjY3IDEwLjA4MzNDOS4xNjY2NyAxMS45MTY3IDEwLjY2NjcgMTMuNDE2NyAxMi41IDEzLjQxNjdDMTQuMzMzMyAxMy40MTY3IDE1LjgzMzMgMTEuOTE2NyAxNS44MzMzIDEwLjA4MzNIMTMuMzMzM1Y3LjVDMTMuMzMzMyA1LjY2NjY3IDExLjgzMzMgNC4xNjY2NyAxMCA0LjE2NjY3WiIgZmlsbD0iIzQyODVGNCIvPgo8L3N2Zz4K');
+}
+
+.asl-provider-btn.asl-facebook .asl-provider-icon {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDJDNi4xMzQgMiAzIDUuMTM0IDMgOUMzIDEyLjg2NiA2LjEzNCAxNiAxMCAxNkMxMy44NjYgMTYgMTcgMTIuODY2IDE3IDlDMTcgNS4xMzQgMTMuODY2IDIgMTAgMloiIGZpbGw9IiMxODc3RjIiLz4KPC9zdmc+Cg==');
+}
+
+.asl-provider-btn.asl-twitter .asl-provider-icon {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDJDNi4xMzQgMiAzIDUuMTM0IDMgOUMzIDEyLjg2NiA2LjEzNCAxNiAxMCAxNkMxMy44NjYgMTYgMTcgMTIuODY2IDE3IDlDMTcgNS4xMzQgMTMuODY2IDIgMTAgMloiIGZpbGw9IiMxREExRjIiLz4KPC9zdmc+Cg==');
+}
+
+.asl-provider-btn.asl-linkedin .asl-provider-icon {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDJDNi4xMzQgMiAzIDUuMTM0IDMgOUMzIDEyLjg2NiA2LjEzNCAxNiAxMCAxNkMxMy44NjYgMTYgMTcgMTIuODY2IDE3IDlDMTcgNS4xMzQgMTMuODY2IDIgMTAgMloiIGZpbGw9IiMwMDc3QjUiLz4KPC9zdmc+Cg==');
+}
+
+.asl-provider-label {
+    font-weight: 500;
+}
+
+.asl-loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+.asl-spinner {
+    width: 30px;
+    height: 30px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Style Variations */
+.asl-social-login[data-style="minimal"] .asl-provider-btn {
+    background: transparent;
+    border: 1px solid #ddd;
+    box-shadow: none;
+}
+
+.asl-social-login[data-style="minimal"] .asl-provider-btn:hover {
+    background: #f8f9fa;
+    transform: none;
+    box-shadow: none;
+}
+
+.asl-social-login[data-style="card"] {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.asl-social-login[data-style="card"] .asl-provider-btn {
+    background: #fff;
+    border: 1px solid #dee2e6;
+}
+
+.asl-social-login[data-style="dark"] {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.asl-social-login[data-style="dark"] .asl-provider-btn {
+    background: #444;
+    color: #fff;
+    border-color: #555;
+}
+
+.asl-social-login[data-style="dark"] .asl-provider-btn:hover {
+    background: #555;
+}
+
+/* Grid Layout */
+.asl-providers.asl-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.asl-providers.asl-grid .asl-provider-btn {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+}
+
+.asl-providers.asl-grid .asl-provider-icon {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+/* Horizontal Layout */
+.asl-providers.asl-horizontal {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.asl-providers.asl-horizontal .asl-provider-btn {
+    flex: 1;
+    min-width: 150px;
+}
+
+/* Compact Layout */
+.asl-providers.asl-compact .asl-provider-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.asl-providers.asl-compact .asl-provider-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Success/Error States */
+.asl-message {
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+.asl-message.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.asl-message.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.asl-message.info {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+}
+
+/* Loading States */
+.asl-provider-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.asl-provider-btn.loading {
+    position: relative;
+    color: transparent;
+}
+
+.asl-provider-btn.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .asl-providers {
+        gap: 8px;
+    }
+    
+    .asl-provider-btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    
+    .asl-providers.asl-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .asl-providers.asl-horizontal {
+        flex-direction: column;
+    }
+    
+    .asl-providers.asl-horizontal .asl-provider-btn {
+        flex: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .asl-provider-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+    
+    .asl-provider-icon {
+        width: 16px;
+        height: 16px;
+    }
+    
+    .asl-provider-label {
+        font-size: 12px;
+    }
+}
+
+/* Accessibility */
+.asl-provider-btn:focus {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+.asl-provider-btn:focus:not(:focus-visible) {
+    outline: none;
+}
+
+.asl-provider-btn:focus-visible {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .asl-provider-btn {
+        border-width: 2px;
+    }
+    
+    .asl-provider-btn.asl-google {
+        border-color: #000;
+        color: #000;
+    }
+    
+    .asl-provider-btn.asl-facebook {
+        border-color: #000;
+        color: #000;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .asl-provider-btn {
+        transition: none;
+    }
+    
+    .asl-provider-btn:hover {
+        transform: none;
+    }
+    
+    .asl-spinner {
+        animation: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .asl-social-login,
+    .asl-social-register {
+        display: none;
+    }
+}
