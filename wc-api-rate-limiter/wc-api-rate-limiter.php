@@ -572,3 +572,4 @@ add_action('wcarl_cleanup_logs', function() {
     $plugin = WC_API_Rate_Limiter::get_instance();
     $plugin->cleanup_logs();
 });
+

@@ -717,3 +717,4 @@ add_action('wcbo_auto_optimize', function() {
         wp_cache_flush();
     }
 });
+

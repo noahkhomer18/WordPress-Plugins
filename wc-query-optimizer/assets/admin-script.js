@@ -330,3 +330,4 @@ jQuery(document).ready(function($) {
         `)
         .appendTo('head');
 });
+

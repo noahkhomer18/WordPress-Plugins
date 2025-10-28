@@ -309,3 +309,4 @@ Based on Reddit request: "Need a plugin to control API call frequency to improve
 ## Disclaimer
 
 This plugin is for educational and development purposes. For production use, ensure proper testing and monitoring of rate limiting effects on legitimate users.
+

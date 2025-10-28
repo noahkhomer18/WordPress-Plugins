@@ -814,3 +814,4 @@ add_action('wcqo_auto_optimize', function() {
         wp_cache_flush();
     }
 });
+
