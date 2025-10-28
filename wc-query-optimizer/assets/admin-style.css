@@ -1,0 +1,332 @@
+/* WooCommerce Query Optimizer Admin Styles */
+
+.wcqo-admin-container {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.wcqo-settings-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wcqo-settings-section h3 {
+    margin-top: 0;
+    color: #23282d;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.wcqo-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.wcqo-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wcqo-stat-number {
+    font-size: 2em;
+    font-weight: bold;
+    color: #0073aa;
+    margin-bottom: 10px;
+}
+
+.wcqo-stat-label {
+    color: #666;
+    font-size: 14px;
+}
+
+.wcqo-optimization-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.wcqo-optimization-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wcqo-optimization-card h4 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.wcqo-toggle {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.wcqo-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.wcqo-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.wcqo-slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .wcqo-slider {
+    background-color: #0073aa;
+}
+
+input:checked + .wcqo-slider:before {
+    transform: translateX(26px);
+}
+
+.wcqo-table-stats {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wcqo-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.wcqo-table th,
+.wcqo-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.wcqo-table th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+}
+
+.wcqo-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.wcqo-button {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+}
+
+.wcqo-button:hover {
+    background: #005a87;
+    color: #fff;
+}
+
+.wcqo-button-secondary {
+    background: #f1f1f1;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.wcqo-button-secondary:hover {
+    background: #e1e1e1;
+    color: #333;
+}
+
+.wcqo-button-success {
+    background: #28a745;
+}
+
+.wcqo-button-success:hover {
+    background: #218838;
+}
+
+.wcqo-button-warning {
+    background: #ffc107;
+    color: #212529;
+}
+
+.wcqo-button-warning:hover {
+    background: #e0a800;
+    color: #212529;
+}
+
+.wcqo-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #0073aa;
+    border-radius: 50%;
+    animation: wcqo-spin 1s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes wcqo-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.wcqo-help-text {
+    font-size: 13px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.wcqo-warning {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.wcqo-success {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.wcqo-error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.wcqo-info {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.wcqo-tabs {
+    border-bottom: 1px solid #ccd0d4;
+    margin-bottom: 20px;
+}
+
+.wcqo-tab {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f1f1f1;
+    border: 1px solid #ccd0d4;
+    border-bottom: none;
+    cursor: pointer;
+    margin-right: 5px;
+    border-radius: 4px 4px 0 0;
+}
+
+.wcqo-tab.active {
+    background: #fff;
+    border-bottom: 1px solid #fff;
+    margin-bottom: -1px;
+}
+
+.wcqo-tab-content {
+    display: none;
+}
+
+.wcqo-tab-content.active {
+    display: block;
+}
+
+.wcqo-progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.wcqo-progress-fill {
+    height: 100%;
+    background-color: #0073aa;
+    transition: width 0.3s ease;
+}
+
+.wcqo-status-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.wcqo-status-indicator.active {
+    background-color: #28a745;
+}
+
+.wcqo-status-indicator.inactive {
+    background-color: #dc3545;
+}
+
+.wcqo-status-indicator.warning {
+    background-color: #ffc107;
+}
+
+@media (max-width: 768px) {
+    .wcqo-stats-grid,
+    .wcqo-optimization-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wcqo-tabs {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .wcqo-tab {
+        display: inline-block;
+        white-space: nowrap;
+    }
+}
